@@ -19,3 +19,5 @@
    * [ ] "ice puck behavior"
    * [ ] leading by hand
    * [ ] turn away / turn towards 
+ * [ ] check out
+   * [ ] remote control app (can we directly control arms - not animation)
