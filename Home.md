@@ -5,6 +5,7 @@
 
 ### SoftBank Robotics Labs
   * https://github.com/softbankrobotics-labs
+  * https://github.com/aldebaran
 
 ### Playful
   * http://vincentberenz.is.tuebingen.mpg.de/videos.html
