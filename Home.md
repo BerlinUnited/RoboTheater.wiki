@@ -36,3 +36,21 @@ http://doc.aldebaran.com/2-5/index_dev_guide.html
   * NaoQiSDK works on the tablet
   * NaoQi 2.9 runs on the main computer
   * it seems no direct access to the main computer is possible
+
+
+
+
+## Code
+
+### Configure WiFi for the Tablet (Python API)
+```python
+from naoqi import ALProxy
+
+tablet = ALProxy("ALTabletService", "localhost", 9559)
+
+tablet.configureWifi("wpa","SSID","password")
+tablet.connectWifi("SSID")
+
+tablet.resetTablet()
+tablet.showWebview("http://google.com")
+```
