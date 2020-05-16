@@ -3,9 +3,14 @@
 
 ## Resources for programming Pepper
 
-### SoftBank Robotics Labs
+### Official SoftBank Repositories
   * https://github.com/softbankrobotics-labs
   * https://github.com/aldebaran
+  * https://github.com/softbankrobotics-research
+  * https://groups.google.com/forum/?fromgroups#!forum/ros-sig-aldebaran
+
+### NaoQi 2.5 Documentation 
+http://doc.aldebaran.com/2-5/index_dev_guide.html
 
 ### Playful
   * http://vincentberenz.is.tuebingen.mpg.de/videos.html
@@ -22,3 +27,12 @@
    * [ ] turn away / turn towards 
  * [ ] check out
    * [ ] remote control app (can we directly control arms - not animation)
+
+
+## Notes on Versions
+
+* current Version of Pepper for Academic purposes is using NaoQi 2.5
+* the new Version for commercial use uses the new NaoQiSDK and NaoQi 2.9 
+  * NaoQiSDK works on the tablet
+  * NaoQi 2.9 runs on the main computer
+  * it seems no direct access to the main computer is possible
