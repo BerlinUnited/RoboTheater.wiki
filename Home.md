@@ -1,5 +1,23 @@
 # Future Fortune
 
+## Examples for Animated Speech
+```
+^start(animations/Stand/Emotions/Negative/Anxious_1)
+Wait?! 
+\pau=1000\ 
+Who is here?
+^wait(animations/Stand/Emotions/Negative/Anxious_1)
+
+Oh, I see it's you! 
+
+\pau=1000\
+
+Let me show you a helicopter!
+
+^run(animations/Stand/Waiting/Helicopter_1)
+
+Did you like it?
+```
 
 ## Resources for programming Pepper
 
