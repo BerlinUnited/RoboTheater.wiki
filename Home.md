@@ -1,5 +1,13 @@
 # Future Fortune
 
+## Zodiac Scene
+The Choregraphe-App: `scenes/tablet_zodiac_app`. For adjusting the dialog edit the file 
+```
+scenes/tablet_zodiac_app/zodiac/zodiac_enu.top
+```
+Documentation for the QiChat Dialog can be found here:  
+http://doc.aldebaran.com/2-5/naoqi/interaction/dialog/aldialog_syntax_toc.html
+
 ## Examples for Animated Speech
 ```
 ^start(animations/Stand/Emotions/Negative/Anxious_1)
