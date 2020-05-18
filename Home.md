@@ -38,6 +38,9 @@ Did you like it?
 ### NaoQi 2.5 Documentation 
 http://doc.aldebaran.com/2-5/index_dev_guide.html
 
+### Choregraphe 
+https://developer.softbankrobotics.com/pepper-naoqi-25-downloads-linux
+
 ### Playful
   * http://vincentberenz.is.tuebingen.mpg.de/videos.html
   * https://arxiv.org/pdf/1903.01352.pdf
