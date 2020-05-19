@@ -39,7 +39,12 @@ Did you like it?
 http://doc.aldebaran.com/2-5/index_dev_guide.html
 
 ### Choregraphe 
-https://developer.softbankrobotics.com/pepper-naoqi-25-downloads-linux
+https://developer.softbankrobotics.com/pepper-qisdk/lessons/mastering-pronunciation
+https://developer.softbankrobotics.com/pepper-qisdk/lessons/mastering-pronunciation/basic-tweaks
+https://developer.softbankrobotics.com/pepper-qisdk/lessons/mastering-pronunciation/advanced-tweaks
+
+### Lessons for Speech on Pepper
+https://developer.softbankrobotics.com/pepper-qisdk/lessons/mastering-pronunciation/basic-tweaks 
 
 ### Playful
   * http://vincentberenz.is.tuebingen.mpg.de/videos.html
