@@ -29,10 +29,13 @@ Did you like it?
 
 ## Resources for programming Pepper
 
-### Official SoftBank Repositories
+### Useful Paper-Repositoreis Repositories
   * https://github.com/softbankrobotics-labs
-  * https://github.com/aldebaran
   * https://github.com/softbankrobotics-research
+  * https://github.com/aldebaran
+  * https://github.com/pepperhacking
+
+### Pepper Mailinglist / Group
   * https://groups.google.com/forum/?fromgroups#!forum/ros-sig-aldebaran
 
 ### NaoQi 2.5 Documentation 
