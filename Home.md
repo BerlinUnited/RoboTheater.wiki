@@ -49,12 +49,6 @@ https://developer.softbankrobotics.com/pepper-qisdk/lessons/mastering-pronunciat
 ### Lessons for Speech on Pepper
 https://developer.softbankrobotics.com/pepper-qisdk/lessons/mastering-pronunciation/basic-tweaks 
 
-### Playful
-  * http://vincentberenz.is.tuebingen.mpg.de/videos.html
-  * https://arxiv.org/pdf/1903.01352.pdf
-  * https://github.com/vincentberenz/playful
-
-
 ## TODO
  * [ ] remote web "dialog"
  * [ ] Chestscreen tests
