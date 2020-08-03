@@ -1,4 +1,4 @@
-# Future Fortune
+# Robot Theater
 
 ## Zodiac Scene
 The Choregraphe-App: `scenes/tablet_zodiac_app`. For adjusting the dialog edit the file 
